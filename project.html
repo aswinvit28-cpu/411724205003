@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+nav{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    background:#111827;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:10px;
+}
+
+@media(min-width:768px){
+    nav{
+        flex-direction:row;
+        justify-content:center;
+        gap:30px;
+    }
+}
+
+.hero{
+    text-align:center;
+    padding:40px 20px;
+    background:#0f172a;
+    color:white;
+}
+
+.hero img{
+    width:300px;
+    max-width:100%;
+    border-radius:20px;
+    margin-top:20px;
+}
+
+video{
+    width:50vw;
+    background:purple;
+    padding:10px;
+    margin-top:20px;
+}
+
+table{
+    width:80%;
+    margin:30px auto;
+    border-collapse:collapse;
+}
+
+th,td{
+    border:1px solid #ccc;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#6d5dfc;
+    color:white;
+}
+
+.btn{
+    display:block;
+    margin:30px auto;
+    padding:12px 25px;
+    border:none;
+    background:purple;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    opacity:0.8;
+    transform:scale(1.05);
+}
+
+.grid-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:15px;
+    padding:20px;
+}
+
+.box{
+    background:#6d5dfc;
+    color:white;
+    text-align:center;
+    padding:30px;
+    font-size:22px;
+    border-radius:10px;
+}
+
+@media(max-width:767px){
+    .grid-container{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>responsive website</h1>
+
+    <img src="120083-3840x2160-desktop-4k-avengers-background-image.jpg">
+
+    <br><br>
+
+    <video controls>
+        <source src="/WhatsApp Video 2026-06-15 at 11.31.51 AM.mp4">
+    </video>
+</section>
+
+<table>
+    <tr>
+        <th>1</th>
+        <th>2</th>
+        <th>3</th>
+    </tr>
+    <tr>
+        <td>name</td>
+        <td>age</td>
+        <td>powers</td>
+    </tr>
+    <tr>
+        <td>thor</td>
+        <td>1500</td>
+        <td>thunder and lightning</td>
+    </tr>
+</table>
+
+<button class="btn" onclick="showMessage()">Click Me</button>
+
+<div class="grid-container">
+    <div class="box">1</div>
+    <div class="box">2</div>
+    <div class="box">3</div>
+    <div class="box">4</div>
+    <div class="box">5</div>
+    <div class="box">6</div>
+    <div class="box">7</div>
+    <div class="box">8</div>
+</div>
+
+<script>
+function showMessage(){
+    alert("Button Clicked!");
+}
+</script>
+
+</body>
+</html>

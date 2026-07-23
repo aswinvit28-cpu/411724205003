@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Promise Example</title>
+</head>
+<body>
+
+<script>
+console.log("A");
+
+setTimeout(() => {
+    console.log("B");
+}, 0);
+
+function example() {
+    console.log("Example Function")
+}
+
+setTimeout(example, 0);
+
+console.log("C");
+
+const promise = new Promise((resolve, reject) => {
+    const success = true;
+
+    if (success) {
+        resolve("Success");
+    } else {
+        reject("Fail");
+    }
+});
+
+promise
+.then(res => console.log(res))
+.catch(err => console.log(err));
+</script>
+
+</body>
+</html>
